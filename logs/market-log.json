@@ -1,0 +1,2696 @@
+[
+  {
+    "timestamp": "2026-02-14T08:28:58.661Z",
+    "spot": 25460.55,
+    "rsi": 29.37,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25566.14
+    ],
+    "supportZones": [
+      25524.79
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-14T08:31:44.324Z",
+    "spot": 25460.55,
+    "rsi": 29.37,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25566.14
+    ],
+    "supportZones": [
+      25524.79
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T03:50:22.026Z",
+    "spot": 25460.55,
+    "rsi": 29.37,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25566.14
+    ],
+    "supportZones": [
+      25524.79
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T03:51:22.034Z",
+    "spot": 25460.55,
+    "rsi": 29.37,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25566.14
+    ],
+    "supportZones": [
+      25524.79
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T03:54:26.556Z",
+    "spot": 25460.55,
+    "rsi": 29.37,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25566.14
+    ],
+    "supportZones": [
+      25524.79
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T03:59:22.988Z",
+    "spot": 25477.35,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      null
+    ],
+    "supportZones": [
+      null
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T04:02:53.161Z",
+    "spot": 25503.5,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      null
+    ],
+    "supportZones": [
+      null
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T04:06:04.842Z",
+    "spot": 25515.55,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      null
+    ],
+    "supportZones": [
+      null
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T04:07:51.102Z",
+    "spot": 25494.55,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [],
+    "supportZones": [],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T04:09:03.303Z",
+    "spot": 25492.35,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [],
+    "supportZones": [],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T04:26:47.996Z",
+    "spot": 25477.95,
+    "rsi": 0,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25528.45
+    ],
+    "supportZones": [],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T04:32:07.749Z",
+    "spot": 25516.3,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25528.45
+    ],
+    "supportZones": [
+      25431.9
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T04:51:54.162Z",
+    "spot": 25544.7,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25528.45
+    ],
+    "supportZones": [
+      25431.9
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T05:01:42.892Z",
+    "spot": 25527.35,
+    "rsi": 60.29,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25528.45,
+      25561.85
+    ],
+    "supportZones": [
+      25431.9
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T05:04:44.286Z",
+    "spot": 25534.8,
+    "rsi": 61.45,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25528.45,
+      25561.85
+    ],
+    "supportZones": [
+      25431.9
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T05:12:10.243Z",
+    "spot": 25535.65,
+    "rsi": 61.28,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25528.45,
+      25561.85
+    ],
+    "supportZones": [
+      25431.9,
+      25518.9
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T05:22:37.319Z",
+    "spot": 25521.3,
+    "rsi": 58.07,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      25528.45,
+      25561.85
+    ],
+    "supportZones": [
+      25431.9,
+      25518.9
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T05:29:42.909Z",
+    "spot": 25522.5,
+    "rsi": 58.06,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      25528.45,
+      25561.85
+    ],
+    "supportZones": [
+      25431.9,
+      25518.9
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T05:32:59.249Z",
+    "spot": 25512.5,
+    "rsi": 55.04,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      25528.45,
+      25561.85
+    ],
+    "supportZones": [
+      25431.9,
+      25518.9
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T05:34:47.973Z",
+    "spot": 25531.6,
+    "rsi": 60.02,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25528.45,
+      25561.85
+    ],
+    "supportZones": [
+      25431.9,
+      25518.9
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T06:11:04.621Z",
+    "spot": 25523.65,
+    "rsi": 54.93,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      25545.82
+    ],
+    "supportZones": [
+      25431.9,
+      25512.47
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T06:42:38.587Z",
+    "spot": 25550.75,
+    "rsi": 62.51,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25542.25
+    ],
+    "supportZones": [
+      25431.9,
+      25510.11
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T06:52:18.931Z",
+    "spot": 25553.5,
+    "rsi": 61.75,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25542.25
+    ],
+    "supportZones": [
+      25431.9,
+      25510.11
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T06:57:30.875Z",
+    "spot": 25570.1,
+    "rsi": 67.36,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25542.25
+    ],
+    "supportZones": [
+      25431.9,
+      25510.11
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T07:01:12.186Z",
+    "spot": 25584.35,
+    "rsi": 70.61,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25542.25
+    ],
+    "supportZones": [
+      25431.9,
+      25510.11
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T07:04:24.878Z",
+    "spot": 25586.2,
+    "rsi": 71,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25542.25
+    ],
+    "supportZones": [
+      25431.9,
+      25510.11
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T07:29:47.175Z",
+    "spot": 25554.1,
+    "rsi": 54.55,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      25542.25,
+      25590.9
+    ],
+    "supportZones": [
+      25431.9,
+      25510.11
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T08:12:29.964Z",
+    "spot": 25588.05,
+    "rsi": 62.47,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25542.25,
+      25587.88
+    ],
+    "supportZones": [
+      25431.9,
+      25510.11,
+      25557.5
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T08:27:10.981Z",
+    "spot": 25551.05,
+    "rsi": 45.95,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      25542.25,
+      25589.97
+    ],
+    "supportZones": [
+      25431.9,
+      25510.11,
+      25557.5
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T08:48:06.383Z",
+    "spot": 25580.15,
+    "rsi": 56.25,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25542.25,
+      25589.97
+    ],
+    "supportZones": [
+      25431.9,
+      25510.11,
+      25553.28
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T09:00:49.383Z",
+    "spot": 25623.65,
+    "rsi": 67.8,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      25542.25,
+      25589.97
+    ],
+    "supportZones": [
+      25431.9,
+      25510.11,
+      25555.09
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T09:16:32.712Z",
+    "spot": 25647,
+    "rsi": 69.28,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      25542.25,
+      25589.97,
+      25654.95
+    ],
+    "supportZones": [
+      25431.9,
+      25510.11,
+      25555.09
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T09:46:57.316Z",
+    "spot": 25681.5,
+    "rsi": 70,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25542.25,
+      25589.97,
+      25669.85
+    ],
+    "supportZones": [
+      25431.9,
+      25510.11,
+      25555.09
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-16T10:36:35.587Z",
+    "spot": 25682.75,
+    "rsi": 68.68,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25542.25,
+      25589.97,
+      25669.85,
+      25697
+    ],
+    "supportZones": [
+      25431.9,
+      25510.11,
+      25555.09
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-20T04:08:47.137Z",
+    "spot": 25456.8,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [],
+    "supportZones": [
+      25379.75
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-20T04:27:12.688Z",
+    "spot": 25521.6,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [],
+    "supportZones": [
+      25379.75
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-20T04:53:15.094Z",
+    "spot": 25546.75,
+    "rsi": 0,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25524.7
+    ],
+    "supportZones": [
+      25379.75,
+      25468.95
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-20T05:07:43.472Z",
+    "spot": 25570.85,
+    "rsi": 66.59,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25524.7
+    ],
+    "supportZones": [
+      25379.75,
+      25468.95
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-20T05:26:14.752Z",
+    "spot": 25588.7,
+    "rsi": 67.35,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25524.7,
+      25606.5
+    ],
+    "supportZones": [
+      25379.75,
+      25468.95
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-20T06:02:33.470Z",
+    "spot": 25591.4,
+    "rsi": 64.42,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25524.7,
+      25606.5
+    ],
+    "supportZones": [
+      25379.75,
+      25468.95,
+      25560.75
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-20T06:24:50.228Z",
+    "spot": 25583.4,
+    "rsi": 59.96,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25524.7,
+      25606.5
+    ],
+    "supportZones": [
+      25379.75,
+      25468.95,
+      25560.75
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-20T06:36:29.317Z",
+    "spot": 25584.5,
+    "rsi": 58.46,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25524.7,
+      25613.6
+    ],
+    "supportZones": [
+      25379.75,
+      25468.95,
+      25560.75
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-20T07:44:51.173Z",
+    "spot": 25554.75,
+    "rsi": 40.38,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25524.7,
+      25613.6,
+      25663.55
+    ],
+    "supportZones": [
+      25379.75,
+      25468.95,
+      25570.65
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-20T09:37:34.200Z",
+    "spot": 25579.9,
+    "rsi": 45.17,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25524.7,
+      25628.45
+    ],
+    "supportZones": [
+      25379.75,
+      25468.95,
+      25532,
+      25568.92
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-23T04:06:49.826Z",
+    "spot": 25748.25,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [],
+    "supportZones": [],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-23T04:12:59.275Z",
+    "spot": 25733.55,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25771.45
+    ],
+    "supportZones": [],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-23T04:33:42.444Z",
+    "spot": 25734.6,
+    "rsi": 0,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25771.45
+    ],
+    "supportZones": [
+      25711.1
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-23T04:46:13.912Z",
+    "spot": 25713.65,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25771.45
+    ],
+    "supportZones": [
+      25711.1
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-23T05:00:31.308Z",
+    "spot": 25707.6,
+    "rsi": 52.8,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25771.45
+    ],
+    "supportZones": [
+      25708.13
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-23T05:32:54.478Z",
+    "spot": 25686.9,
+    "rsi": 49.51,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25771.45
+    ],
+    "supportZones": [
+      25646.6,
+      25708.13
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-23T06:15:07.159Z",
+    "spot": 25667.35,
+    "rsi": 45.65,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25699.2,
+      25771.45
+    ],
+    "supportZones": [
+      25650.25,
+      25708.13
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-23T07:24:32.213Z",
+    "spot": 25644.05,
+    "rsi": 42.55,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25691.08,
+      25771.45
+    ],
+    "supportZones": [
+      25641.74,
+      25708.13
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-23T08:14:33.349Z",
+    "spot": 25664.9,
+    "rsi": 52.18,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25688.33,
+      25771.45
+    ],
+    "supportZones": [
+      25637.7,
+      25708.13
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-24T04:16:12.200Z",
+    "spot": 25509.4,
+    "rsi": 0,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [],
+    "supportZones": [],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-24T04:36:48.255Z",
+    "spot": 25516.95,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25535.6
+    ],
+    "supportZones": [
+      25482.85
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-24T05:00:04.928Z",
+    "spot": 25495.25,
+    "rsi": 29.63,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25534.13
+    ],
+    "supportZones": [
+      25478.6
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-24T05:20:19.569Z",
+    "spot": 25468.6,
+    "rsi": 26.62,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25527.17
+    ],
+    "supportZones": [
+      25478.6
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-24T06:47:37.996Z",
+    "spot": 25454.85,
+    "rsi": 33.53,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25526.68
+    ],
+    "supportZones": [
+      25472.63
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-24T08:12:16.864Z",
+    "spot": 25363.55,
+    "rsi": 33.94,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25436.53,
+      25526.68
+    ],
+    "supportZones": [
+      25387.2,
+      25416.85,
+      25472.63
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-25T04:14:00.962Z",
+    "spot": 25567.75,
+    "rsi": 0,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25594.95
+    ],
+    "supportZones": [],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-25T05:26:34.918Z",
+    "spot": 25614.55,
+    "rsi": 61.9,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25594.95,
+      25651.13
+    ],
+    "supportZones": [
+      25559.15,
+      25607.5
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-25T05:51:33.091Z",
+    "spot": 25608.85,
+    "rsi": 56.8,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25594.95,
+      25644.35
+    ],
+    "supportZones": [
+      25559.15,
+      25607.5
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-25T06:27:35.193Z",
+    "spot": 25597.5,
+    "rsi": 49.46,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25594.95,
+      25644.35
+    ],
+    "supportZones": [
+      25559.15,
+      25595.38
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-25T06:49:05.533Z",
+    "spot": 25611.1,
+    "rsi": 54.02,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25594.95,
+      25638.81
+    ],
+    "supportZones": [
+      25559.15,
+      25593.11
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-26T04:26:17.421Z",
+    "spot": 25517.8,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25565.6
+    ],
+    "supportZones": [
+      25487.85
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-26T05:00:28.755Z",
+    "spot": 25527.6,
+    "rsi": 48.43,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25569.28
+    ],
+    "supportZones": [
+      25493.97
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-26T05:25:52.150Z",
+    "spot": 25522.3,
+    "rsi": 47.02,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25563.37
+    ],
+    "supportZones": [
+      25507.26
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-26T05:45:39.221Z",
+    "spot": 25525.25,
+    "rsi": 48.72,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25563.37
+    ],
+    "supportZones": [
+      25504.15
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-26T05:49:00.237Z",
+    "spot": 25534.95,
+    "rsi": 51.23,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25563.37
+    ],
+    "supportZones": [
+      25504.15
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-26T05:52:56.506Z",
+    "spot": 25536.55,
+    "rsi": 51.66,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25563.37
+    ],
+    "supportZones": [
+      25504.15
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-26T06:32:45.612Z",
+    "spot": 25470.55,
+    "rsi": 40.49,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25565.24
+    ],
+    "supportZones": [
+      25504.15
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-26T07:44:32.590Z",
+    "spot": 25433.45,
+    "rsi": 41.33,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25461.15,
+      25481.7,
+      25565.24
+    ],
+    "supportZones": [
+      25406.5,
+      25446.55,
+      25504.15
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-26T08:11:56.096Z",
+    "spot": 25440.6,
+    "rsi": 45.34,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25456.4,
+      25481.7,
+      25565.24
+    ],
+    "supportZones": [
+      25405.47,
+      25446.55,
+      25504.15
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-26T08:18:25.178Z",
+    "spot": 25418.95,
+    "rsi": 39.51,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25456.4,
+      25481.7,
+      25565.24
+    ],
+    "supportZones": [
+      25405.47,
+      25446.55,
+      25504.15
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-26T08:22:10.320Z",
+    "spot": 25416.4,
+    "rsi": 38.88,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25456.4,
+      25481.7,
+      25565.24
+    ],
+    "supportZones": [
+      25405.47,
+      25446.55,
+      25504.15
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-26T08:26:53.961Z",
+    "spot": 25445.75,
+    "rsi": 48.43,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25456.4,
+      25481.7,
+      25565.24
+    ],
+    "supportZones": [
+      25405.47,
+      25446.55,
+      25504.15
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-26T08:40:06.758Z",
+    "spot": 25440.9,
+    "rsi": 47.73,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25455.03,
+      25481.7,
+      25565.24
+    ],
+    "supportZones": [
+      25407.88,
+      25446.55,
+      25504.15
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-27T04:36:49.294Z",
+    "spot": 25312.55,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25383.65
+    ],
+    "supportZones": [],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-27T04:37:10.526Z",
+    "spot": 25311.95,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      25383.65
+    ],
+    "supportZones": [],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-27T04:37:28.363Z",
+    "spot": 25310.35,
+    "rsi": 0,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25383.65
+    ],
+    "supportZones": [],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-27T04:39:06.424Z",
+    "spot": 25316.45,
+    "rsi": 0,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25383.65
+    ],
+    "supportZones": [],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-27T04:45:44.284Z",
+    "spot": 25319.7,
+    "rsi": 0,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25383.65
+    ],
+    "supportZones": [
+      25308.6
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-27T04:50:12.269Z",
+    "spot": 25302.95,
+    "rsi": 0,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25383.65
+    ],
+    "supportZones": [],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-27T04:57:19.740Z",
+    "spot": 25320.35,
+    "rsi": 26.77,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25383.65
+    ],
+    "supportZones": [],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-27T05:08:21.113Z",
+    "spot": 25343.55,
+    "rsi": 36.94,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25383.65
+    ],
+    "supportZones": [
+      25292.4
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-02-27T05:14:55.353Z",
+    "spot": 25316.95,
+    "rsi": 29.73,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      25383.65
+    ],
+    "supportZones": [
+      25292.4
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-02T04:09:49.406Z",
+    "spot": 24954.3,
+    "rsi": 0,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [],
+    "supportZones": [],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-02T05:12:40.038Z",
+    "spot": 24852.9,
+    "rsi": 44.67,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24885.25,
+      24953.25,
+      24989.35
+    ],
+    "supportZones": [
+      24853.7,
+      24883.2
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-02T05:31:09.414Z",
+    "spot": 24851.65,
+    "rsi": 46.62,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24885.25,
+      24953.25,
+      24989.35
+    ],
+    "supportZones": [
+      24812.25,
+      24853.7,
+      24883.2
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-02T05:48:10.872Z",
+    "spot": 24838.3,
+    "rsi": 44.38,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24876.97,
+      24953.25,
+      24989.35
+    ],
+    "supportZones": [
+      24812.25,
+      24853.7,
+      24883.2
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-02T06:59:43.280Z",
+    "spot": 24732.75,
+    "rsi": 29.45,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      24842.8,
+      24876.97,
+      24953.25,
+      24989.35
+    ],
+    "supportZones": [
+      24804.85,
+      24853.7,
+      24883.2
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-02T07:27:31.215Z",
+    "spot": 24693.65,
+    "rsi": 27.2,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      24741.25,
+      24842.8,
+      24876.97,
+      24953.25,
+      24989.35
+    ],
+    "supportZones": [
+      24679.1,
+      24718.55,
+      24804.85,
+      24853.7,
+      24883.2
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-02T08:09:50.132Z",
+    "spot": 24675.95,
+    "rsi": 25.39,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      24708.8,
+      24741.25,
+      24842.8,
+      24876.97,
+      24953.25,
+      24989.35
+    ],
+    "supportZones": [
+      24679.1,
+      24718.55,
+      24804.85,
+      24853.7,
+      24883.2
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-04T03:58:56.511Z",
+    "spot": 24373.4,
+    "rsi": 0,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [],
+    "supportZones": [],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-04T04:26:32.406Z",
+    "spot": 24350.3,
+    "rsi": 0,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24416.2
+    ],
+    "supportZones": [
+      24315.45
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-04T04:54:49.545Z",
+    "spot": 24403.7,
+    "rsi": 0,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24416.2
+    ],
+    "supportZones": [
+      24310.43
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-04T05:01:39.712Z",
+    "spot": 24412.4,
+    "rsi": 53.63,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24416.2
+    ],
+    "supportZones": [
+      24310.43
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-04T05:18:22.210Z",
+    "spot": 24408.7,
+    "rsi": 53.22,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24416.2,
+      24437.35
+    ],
+    "supportZones": [
+      24310.43
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-04T05:46:23.753Z",
+    "spot": 24434.7,
+    "rsi": 56.67,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24425.32
+    ],
+    "supportZones": [
+      24310.43,
+      24377.83
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-04T05:49:58.142Z",
+    "spot": 24412,
+    "rsi": 52.2,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24425.32
+    ],
+    "supportZones": [
+      24310.43,
+      24377.83
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-04T06:02:05.070Z",
+    "spot": 24362.55,
+    "rsi": 43.69,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24425.32,
+      24461.4
+    ],
+    "supportZones": [
+      24310.43,
+      24377.83
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-04T06:06:22.509Z",
+    "spot": 24370.9,
+    "rsi": 45.37,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24425.32,
+      24461.4
+    ],
+    "supportZones": [
+      24310.43,
+      24377.83
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-04T06:45:45.690Z",
+    "spot": 24382.9,
+    "rsi": 48.92,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24419.25,
+      24461.4
+    ],
+    "supportZones": [
+      24310.43,
+      24354.22,
+      24377.83
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-04T07:09:47.155Z",
+    "spot": 24377.65,
+    "rsi": 48.34,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24415.86,
+      24461.4
+    ],
+    "supportZones": [
+      24310.43,
+      24365.27
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-04T07:32:17.432Z",
+    "spot": 24418.3,
+    "rsi": 60.82,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24415.86,
+      24461.4
+    ],
+    "supportZones": [
+      24310.43,
+      24364.02
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-04T08:02:12.763Z",
+    "spot": 24463.65,
+    "rsi": 65.79,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24415.86,
+      24461.4
+    ],
+    "supportZones": [
+      24310.43,
+      24364.02,
+      24432.3
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-04T09:17:26.714Z",
+    "spot": 24559.9,
+    "rsi": 65.85,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24415.86,
+      24469.57,
+      24574.65
+    ],
+    "supportZones": [
+      24310.43,
+      24364.02,
+      24422.07,
+      24502.6
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-04T10:14:05.202Z",
+    "spot": 24480.5,
+    "rsi": 48.23,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24415.86,
+      24469.57,
+      24574.65,
+      24602.45
+    ],
+    "supportZones": [
+      24310.43,
+      24364.02,
+      24429.31,
+      24502.6
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-06T04:23:29.289Z",
+    "spot": 24647,
+    "rsi": 0,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [],
+    "supportZones": [
+      24639.8
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-06T04:47:02.584Z",
+    "spot": 24664.95,
+    "rsi": 0,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      24688.1
+    ],
+    "supportZones": [
+      24616.95,
+      24639.8
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-06T05:27:45.577Z",
+    "spot": 24586,
+    "rsi": 46.94,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      24681.88
+    ],
+    "supportZones": [
+      24616.95,
+      24639.8
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-06T05:39:00.912Z",
+    "spot": 24633.5,
+    "rsi": 56.06,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      24681.88
+    ],
+    "supportZones": [
+      24575.15,
+      24616.95,
+      24639.8
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-06T06:15:37.640Z",
+    "spot": 24613.35,
+    "rsi": 50.87,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      24648.7,
+      24681.88
+    ],
+    "supportZones": [
+      24584.53,
+      24616.95,
+      24639.8
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-06T06:46:20.932Z",
+    "spot": 24615.1,
+    "rsi": 50.43,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      24651.63,
+      24681.88
+    ],
+    "supportZones": [
+      24599.42,
+      24639.8
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-06T07:07:32.324Z",
+    "spot": 24592.75,
+    "rsi": 45.75,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      24644.9,
+      24681.88
+    ],
+    "supportZones": [
+      24594.75,
+      24639.8
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-06T08:08:05.104Z",
+    "spot": 24618.9,
+    "rsi": 54.5,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      24632.76,
+      24681.88
+    ],
+    "supportZones": [
+      24592.84,
+      24639.8
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-06T08:46:49.019Z",
+    "spot": 24610,
+    "rsi": 55.15,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      24631.22,
+      24681.88
+    ],
+    "supportZones": [
+      24543.2,
+      24590.47,
+      24639.8
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-06T08:59:55.379Z",
+    "spot": 24594.8,
+    "rsi": 49.92,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      24631.22,
+      24681.88
+    ],
+    "supportZones": [
+      24543.2,
+      24590.47,
+      24639.8
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-06T09:59:51.483Z",
+    "spot": 24473.7,
+    "rsi": 37.29,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      24629.11,
+      24681.88
+    ],
+    "supportZones": [
+      24415.75,
+      24445.35,
+      24543.2,
+      24590.47,
+      24639.8
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-09T04:34:57.649Z",
+    "spot": 23759.05,
+    "rsi": 0,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23799.3
+    ],
+    "supportZones": [
+      23704.82
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-09T05:25:26.051Z",
+    "spot": 23850.45,
+    "rsi": 60.21,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23795.53,
+      23834.15
+    ],
+    "supportZones": [
+      23704.82,
+      23750.45
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-09T05:50:23.380Z",
+    "spot": 23833.9,
+    "rsi": 56.25,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23795.53,
+      23834.15,
+      23896
+    ],
+    "supportZones": [
+      23704.82,
+      23750.38,
+      23784.45
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-09T06:33:50.308Z",
+    "spot": 23871.55,
+    "rsi": 57.48,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23795.53,
+      23834.15,
+      23896,
+      23932
+    ],
+    "supportZones": [
+      23704.82,
+      23750.38,
+      23784.45,
+      23878.75
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-09T06:51:12.361Z",
+    "spot": 23844.85,
+    "rsi": 50.63,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23795.53,
+      23834.15,
+      23896,
+      23932
+    ],
+    "supportZones": [
+      23704.82,
+      23750.38,
+      23784.45,
+      23828.35,
+      23878.75
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-09T07:24:43.162Z",
+    "spot": 23889.15,
+    "rsi": 58.66,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23795.53,
+      23834.15,
+      23896,
+      23932
+    ],
+    "supportZones": [
+      23704.82,
+      23750.38,
+      23784.45,
+      23831.22,
+      23878.75
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-09T07:50:14.510Z",
+    "spot": 23863.95,
+    "rsi": 50.12,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23795.53,
+      23834.15,
+      23896,
+      23925.1
+    ],
+    "supportZones": [
+      23704.82,
+      23750.38,
+      23784.45,
+      23831.22,
+      23878.75
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-09T08:46:41.960Z",
+    "spot": 23872.5,
+    "rsi": 48.41,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23795.53,
+      23834.15,
+      23919.06
+    ],
+    "supportZones": [
+      23704.82,
+      23750.38,
+      23784.45,
+      23850.93
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-09T09:15:48.643Z",
+    "spot": 23946.15,
+    "rsi": 65.13,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23795.53,
+      23834.15,
+      23916.68
+    ],
+    "supportZones": [
+      23704.82,
+      23750.38,
+      23784.45,
+      23853.1
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-10T04:36:05.195Z",
+    "spot": 24127.4,
+    "rsi": 0,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      24158.3
+    ],
+    "supportZones": [
+      24082.78
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-10T04:53:00.911Z",
+    "spot": 24164,
+    "rsi": 0,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      24158.3
+    ],
+    "supportZones": [
+      24082.78
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-10T05:25:54.389Z",
+    "spot": 24192.65,
+    "rsi": 53.99,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      24158.3,
+      24223.45
+    ],
+    "supportZones": [
+      24082.78
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-10T06:47:11.094Z",
+    "spot": 24180.35,
+    "rsi": 45.2,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      24158.3,
+      24235.03
+    ],
+    "supportZones": [
+      24082.78,
+      24191.32
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-10T07:20:17.258Z",
+    "spot": 24184.5,
+    "rsi": 49.61,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      24158.3,
+      24191.5,
+      24235.03
+    ],
+    "supportZones": [
+      24082.78,
+      24142.75,
+      24191.32
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-11T06:51:45.099Z",
+    "spot": 24021,
+    "rsi": 37.27,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      24023.85,
+      24114.1,
+      24141.95
+    ],
+    "supportZones": [
+      23978.8,
+      24049.05,
+      24103.45
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-11T08:45:53.296Z",
+    "spot": 23945.8,
+    "rsi": 39.31,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23966.25,
+      24016.31,
+      24114.1,
+      24141.95
+    ],
+    "supportZones": [
+      23913.45,
+      23938.7,
+      23975.77,
+      24049.05,
+      24103.45
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-11T08:55:25.437Z",
+    "spot": 23901.05,
+    "rsi": 30.14,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23966.25,
+      24016.31,
+      24114.1,
+      24141.95
+    ],
+    "supportZones": [
+      23913.45,
+      23938.7,
+      23975.77,
+      24049.05,
+      24103.45
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-11T09:12:03.307Z",
+    "spot": 23922.35,
+    "rsi": 41.87,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23971.65,
+      24016.31,
+      24114.1,
+      24141.95
+    ],
+    "supportZones": [
+      23892,
+      23913.45,
+      23938.7,
+      23975.77,
+      24049.05,
+      24103.45
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-11T09:18:59.343Z",
+    "spot": 23918.8,
+    "rsi": 41.3,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23971.65,
+      24016.31,
+      24114.1,
+      24141.95
+    ],
+    "supportZones": [
+      23892,
+      23913.45,
+      23938.7,
+      23975.77,
+      24049.05,
+      24103.45
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-11T13:30:10.282Z",
+    "spot": 23866.85,
+    "rsi": 38.54,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23971.65,
+      24016.31,
+      24114.1,
+      24141.95
+    ],
+    "supportZones": [
+      23854.35,
+      23892,
+      23913.45,
+      23938.7,
+      23975.77,
+      24049.05,
+      24103.45
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-11T13:31:52.580Z",
+    "spot": 23866.85,
+    "rsi": 38.54,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23971.65,
+      24016.31,
+      24114.1,
+      24141.95
+    ],
+    "supportZones": [
+      23854.35,
+      23892,
+      23913.45,
+      23938.7,
+      23975.77,
+      24049.05,
+      24103.45
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-11T13:36:49.422Z",
+    "spot": 23866.85,
+    "rsi": 38.54,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23971.65,
+      24016.31,
+      24114.1,
+      24141.95
+    ],
+    "supportZones": [
+      23854.35,
+      23892,
+      23913.45,
+      23938.7,
+      23975.77,
+      24049.05,
+      24103.45
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-11T13:39:33.565Z",
+    "spot": 23866.85,
+    "rsi": 38.54,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23971.65,
+      24016.31,
+      24114.1,
+      24141.95
+    ],
+    "supportZones": [
+      23854.35,
+      23892,
+      23913.45,
+      23938.7,
+      23975.77,
+      24049.05,
+      24103.45
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-11T14:20:12.727Z",
+    "spot": 23866.85,
+    "rsi": 38.54,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23971.65,
+      24016.31,
+      24114.1,
+      24141.95
+    ],
+    "supportZones": [
+      23854.35,
+      23892,
+      23913.45,
+      23938.7,
+      23975.77,
+      24049.05,
+      24103.45
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-12T03:58:00.873Z",
+    "spot": 23597.6,
+    "rsi": 0,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [],
+    "supportZones": [],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-12T04:31:27.869Z",
+    "spot": 23673.8,
+    "rsi": 0,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23619.6
+    ],
+    "supportZones": [
+      23569.4
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-12T04:48:27.101Z",
+    "spot": 23594.15,
+    "rsi": 0,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23619.6,
+      23696.75
+    ],
+    "supportZones": [
+      23569.4
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-12T05:39:13.569Z",
+    "spot": 23738.25,
+    "rsi": 66.96,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23619.6,
+      23696.75,
+      23721.05
+    ],
+    "supportZones": [
+      23569.4,
+      23589.9,
+      23669.3
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-12T05:52:08.180Z",
+    "spot": 23670.2,
+    "rsi": 53.35,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23619.6,
+      23696.75,
+      23721.05,
+      23774
+    ],
+    "supportZones": [
+      23569.4,
+      23589.9,
+      23669.3
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-12T06:04:36.941Z",
+    "spot": 23693.35,
+    "rsi": 56.82,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23619.6,
+      23696.75,
+      23721.05,
+      23774
+    ],
+    "supportZones": [
+      23569.4,
+      23589.9,
+      23667.15
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-12T06:20:13.224Z",
+    "spot": 23695.1,
+    "rsi": 56.05,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23619.6,
+      23696.75,
+      23721.05,
+      23774
+    ],
+    "supportZones": [
+      23569.4,
+      23589.9,
+      23667.15
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-12T06:31:13.145Z",
+    "spot": 23743.15,
+    "rsi": 63.98,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23619.6,
+      23696.75,
+      23721.05,
+      23774
+    ],
+    "supportZones": [
+      23569.4,
+      23589.9,
+      23667.15
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-12T06:44:55.635Z",
+    "spot": 23749.5,
+    "rsi": 63.14,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23619.6,
+      23696.75,
+      23721.05,
+      23774
+    ],
+    "supportZones": [
+      23569.4,
+      23589.9,
+      23667.15
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-12T07:05:20.897Z",
+    "spot": 23721,
+    "rsi": 54.38,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23619.6,
+      23696.75,
+      23721.05,
+      23766.6
+    ],
+    "supportZones": [
+      23569.4,
+      23589.9,
+      23667.15,
+      23710.5
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-12T07:52:05.383Z",
+    "spot": 23702.5,
+    "rsi": 49.71,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23619.6,
+      23696.75,
+      23721.72,
+      23766.6
+    ],
+    "supportZones": [
+      23569.4,
+      23589.9,
+      23663.57,
+      23710.5
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-12T07:55:41.312Z",
+    "spot": 23735.75,
+    "rsi": 56.09,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23619.6,
+      23696.75,
+      23721.05,
+      23766.6
+    ],
+    "supportZones": [
+      23569.4,
+      23589.9,
+      23663.57,
+      23710.5
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-12T08:01:51.827Z",
+    "spot": 23779.7,
+    "rsi": 63.45,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23619.6,
+      23696.75,
+      23721.05,
+      23766.6
+    ],
+    "supportZones": [
+      23569.4,
+      23589.9,
+      23663.57,
+      23710.5
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-12T08:04:41.498Z",
+    "spot": 23804.85,
+    "rsi": 66.71,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23619.6,
+      23696.75,
+      23721.05,
+      23766.6
+    ],
+    "supportZones": [
+      23569.4,
+      23589.9,
+      23663.57,
+      23710.5
+    ],
+    "tradeDecision": {
+      "source": "RANGE_BREAKOUT",
+      "type": "LONG",
+      "entry": 23804.85,
+      "stopLoss": 23766.6,
+      "target": 23881.35,
+      "rr": 2
+    }
+  },
+  {
+    "timestamp": "2026-03-12T08:11:41.346Z",
+    "spot": 23816.1,
+    "rsi": 68.12,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23619.6,
+      23696.75,
+      23721.05,
+      23766.6
+    ],
+    "supportZones": [
+      23569.4,
+      23589.9,
+      23663.57,
+      23710.5
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-12T08:18:46.073Z",
+    "spot": 23793.15,
+    "rsi": 62.61,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23619.6,
+      23696.75,
+      23721.05,
+      23766.6
+    ],
+    "supportZones": [
+      23569.4,
+      23589.9,
+      23663.57,
+      23710.5
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-12T10:01:54.387Z",
+    "spot": 23639.15,
+    "rsi": 39.52,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23619.6,
+      23688.28,
+      23721.05,
+      23759.45,
+      23833.15
+    ],
+    "supportZones": [
+      23569.4,
+      23597.72,
+      23663.57,
+      23707.37
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-13T05:02:14.583Z",
+    "spot": 23353,
+    "rsi": 32.96,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      23492.4
+    ],
+    "supportZones": [
+      23305.75,
+      23415.25
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-13T05:21:44.515Z",
+    "spot": 23358.45,
+    "rsi": 39.65,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      23360,
+      23492.4
+    ],
+    "supportZones": [
+      23305.75,
+      23415.25
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-13T05:29:25.042Z",
+    "spot": 23359.4,
+    "rsi": 39.87,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23360,
+      23492.4
+    ],
+    "supportZones": [
+      23307.53,
+      23415.25
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-13T05:45:03.975Z",
+    "spot": 23322.55,
+    "rsi": 35.29,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23369.78,
+      23492.4
+    ],
+    "supportZones": [
+      23307.53,
+      23415.25
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-13T06:00:25.691Z",
+    "spot": 23373.1,
+    "rsi": 47.73,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      23369.78,
+      23492.4
+    ],
+    "supportZones": [
+      23308.23,
+      23415.25
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-13T06:03:17.579Z",
+    "spot": 23387.5,
+    "rsi": 50.63,
+    "oiBias": "CALL_DOMINANT",
+    "resistanceZones": [
+      23369.78,
+      23492.4
+    ],
+    "supportZones": [
+      23308.23,
+      23415.25
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-13T06:30:48.353Z",
+    "spot": 23355.8,
+    "rsi": 43.03,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23369.78,
+      23414.9,
+      23492.4
+    ],
+    "supportZones": [
+      23308.23,
+      23415.25
+    ],
+    "tradeDecision": {
+      "source": "FIB_TREND",
+      "type": "LONG",
+      "entry": 23355.8,
+      "stopLoss": 23339.6392,
+      "target": 23414.9,
+      "rr": 3.66
+    }
+  },
+  {
+    "timestamp": "2026-03-13T06:41:14.589Z",
+    "spot": 23325.15,
+    "rsi": 37.55,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23369.78,
+      23414.9,
+      23492.4
+    ],
+    "supportZones": [
+      23308.23,
+      23415.25
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-13T06:52:48.718Z",
+    "spot": 23300.8,
+    "rsi": 33.85,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23369.78,
+      23414.9,
+      23492.4
+    ],
+    "supportZones": [
+      23308.23,
+      23415.25
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-13T07:01:48.983Z",
+    "spot": 23253.9,
+    "rsi": 29.14,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23369.78,
+      23414.9,
+      23492.4
+    ],
+    "supportZones": [
+      23308.23,
+      23415.25
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-13T07:39:56.905Z",
+    "spot": 23200.45,
+    "rsi": 27.86,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23250.2,
+      23369.78,
+      23414.9,
+      23492.4
+    ],
+    "supportZones": [
+      23193.55,
+      23308.23,
+      23415.25
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-13T07:58:27.262Z",
+    "spot": 23174.95,
+    "rsi": 31.68,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23250.2,
+      23369.78,
+      23414.9,
+      23492.4
+    ],
+    "supportZones": [
+      23193.55,
+      23308.23,
+      23415.25
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-13T08:15:15.335Z",
+    "spot": 23156.65,
+    "rsi": 32.84,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23202.65,
+      23250.2,
+      23369.78,
+      23414.9,
+      23492.4
+    ],
+    "supportZones": [
+      23136.5,
+      23193.55,
+      23308.23,
+      23415.25
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-13T08:38:23.782Z",
+    "spot": 23172.75,
+    "rsi": 42.03,
+    "oiBias": "NEUTRAL",
+    "resistanceZones": [
+      23202.65,
+      23250.2,
+      23369.78,
+      23414.9,
+      23492.4
+    ],
+    "supportZones": [
+      23112,
+      23136.5,
+      23193.55,
+      23308.23,
+      23415.25
+    ],
+    "tradeDecision": null
+  },
+  {
+    "timestamp": "2026-03-13T09:44:53.881Z",
+    "spot": 23161.8,
+    "rsi": 44.01,
+    "oiBias": "PUT_DOMINANT",
+    "resistanceZones": [
+      23202.65,
+      23254.4,
+      23369.78,
+      23414.9,
+      23492.4
+    ],
+    "supportZones": [
+      23112,
+      23136.5,
+      23193.55,
+      23308.23,
+      23415.25
+    ],
+    "tradeDecision": null
+  }
+]
