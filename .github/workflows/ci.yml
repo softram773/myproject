@@ -16,6 +16,15 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: waitforCheck
+        timeout-minutes: 20
+        run: |
+          for i in $(seq 50 -1 1); do
+            echo "Waiting... $i second(s) remaining"
+            sleep 1
+          done
+          echo "Countdown complete."
+
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
