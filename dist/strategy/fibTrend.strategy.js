@@ -3,6 +3,8 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.evaluateFibTrend = evaluateFibTrend;
 const swingDetector_1 = require("../structure/swingDetector");
 const atr_1 = require("../indicators/atr");
+const volatility_1 = require("../indicators/volatility");
+const candlePattern_1 = require("../utils/candlePattern");
 function evaluateFibTrend(spot, rsi, oiBias, candles) {
     if (candles.length < 30)
         return null;
@@ -48,14 +50,18 @@ function evaluateFibTrend(spot, rsi, oiBias, candles) {
         console.log("Fib 61.8:", fib61.toFixed(2));
         console.log("Spot:", spot);
         console.log("---------------------------");
-        const nearFib = Math.abs(spot - fib38) < 35 ||
-            Math.abs(spot - fib50) < 35;
-        if (nearFib &&
+        const inBearishFibZone = spot >= fib50 &&
+            spot <= fib61;
+        if (inBearishFibZone) {
+            console.log("Near Fib Pullback Detected");
+        }
+        if (inBearishFibZone &&
             oiBias !== "PUT_DOMINANT" &&
             rsi > 45 &&
             rsi < 65) {
             const entry = spot;
-            const stopLoss = fib61 + 10;
+            const lastSwingHigh = currHigh.price;
+            const stopLoss = lastSwingHigh + 10;
             const target = currLow.price;
             const rr = (entry - target) / (stopLoss - entry);
             if (rr >= 1.8) {
@@ -93,12 +99,28 @@ function evaluateFibTrend(spot, rsi, oiBias, candles) {
         console.log("---------------------------");
         const nearFib = Math.abs(spot - fib38) < 35 ||
             Math.abs(spot - fib50) < 35;
-        if (nearFib &&
-            oiBias !== "CALL_DOMINANT" &&
+        if (nearFib) {
+            console.log("Near Fib Pullback Detected");
+        }
+        if (!nearFib) {
+            return null;
+        }
+        const lastCandle = candles[candles.length - 1];
+        if (!(0, candlePattern_1.isBullishRejection)(lastCandle)) {
+            return null;
+        }
+        if (!(0, candlePattern_1.volumeSpike)(candles)) {
+            return null;
+        }
+        if (!(0, volatility_1.isVolatilityExpanding)(candles)) {
+            return null;
+        }
+        if (oiBias !== "CALL_DOMINANT" &&
             rsi > 35 &&
             rsi < 55) {
             const entry = spot;
-            const stopLoss = fib61 - 10;
+            const lastSwingLow = currLow.price;
+            const stopLoss = lastSwingLow - 10;
             const target = currHigh.price;
             const rr = (target - entry) / (entry - stopLoss);
             if (rr >= 1.8) {

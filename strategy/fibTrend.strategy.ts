@@ -1,6 +1,8 @@
 import { Candle, OIBias } from "../core/types";
 import { detectSwings } from "../structure/swingDetector";
 import { calculateATR } from "../indicators/atr";
+import { isVolatilityExpanding } from "../indicators/volatility";
+import { isBullishRejection, volumeSpike } from "../utils/candlePattern";
 
 interface FibTrade {
   type: "LONG" | "SHORT";
@@ -73,22 +75,23 @@ if (impulse < dynamicThreshold) {
     console.log("Spot:", spot);
     console.log("---------------------------");
 
-    const nearFib =
-      Math.abs(spot - fib38) < 35 ||
-      Math.abs(spot - fib50) < 35;
+    const inBearishFibZone =
+      spot >= fib50 &&
+      spot <= fib61;
 
-    if (nearFib) {
+    if (inBearishFibZone) {
       console.log("Near Fib Pullback Detected");
     }
 
     if (
-      nearFib &&
+      inBearishFibZone &&
       oiBias !== "PUT_DOMINANT" &&
       rsi > 45 &&
       rsi < 65
     ) {
       const entry = spot;
-      const stopLoss = fib61 + 10;
+      const lastSwingHigh = currHigh.price;
+      const stopLoss = lastSwingHigh + 10;
       const target = currLow.price;
       const rr = (entry - target) / (stopLoss - entry);
 
@@ -139,14 +142,32 @@ if (impulse < dynamicThreshold) {
       console.log("Near Fib Pullback Detected");
     }
 
+    if (!nearFib) {
+      return null;
+    }
+
+    const lastCandle = candles[candles.length - 1];
+
+    if (!isBullishRejection(lastCandle)) {
+      return null;
+    }
+
+    if (!volumeSpike(candles)) {
+      return null;
+    }
+
+    if (!isVolatilityExpanding(candles)) {
+      return null;
+    }
+
     if (
-      nearFib &&
       oiBias !== "CALL_DOMINANT" &&
       rsi > 35 &&
       rsi < 55
     ) {
       const entry = spot;
-      const stopLoss = fib61 - 10;
+      const lastSwingLow = currLow.price;
+      const stopLoss = lastSwingLow - 10;
       const target = currHigh.price;
       const rr = (target - entry) / (entry - stopLoss);
 

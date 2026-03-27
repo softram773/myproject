@@ -72,11 +72,21 @@ class DhanAdapter {
     }
     // 3️ Fetch Option Chain
     async fetchOptionChain(expiry) {
-        const response = await axios_1.default.post(`${BASE_URL}/optionchain`, {
-            underlyingScrip: 13,
-            underlyingSeg: "IDX_I",
-            expiry: expiry,
-        }, { headers });
+        let response;
+        try {
+            response = await axios_1.default.post(`${BASE_URL}/optionchain`, {
+                underlyingScrip: 13,
+                underlyingSeg: "IDX_I",
+                expiry: expiry,
+            }, { headers });
+        }
+        catch (error) {
+            if (error.response?.status === 400) {
+                console.log("Option chain request failed (400).", error.response?.data);
+                return [];
+            }
+            throw error;
+        }
         const oc = response.data?.data?.oc;
         if (!oc) {
             console.log("No option chain data.");

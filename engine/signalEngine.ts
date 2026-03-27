@@ -15,6 +15,8 @@ import { Candle, OIBias } from "../core/types";
 import { evaluateStrategy } from "../strategy/simpleIntraday.strategy";
 import { evaluateFibTrend } from "../strategy/fibTrend.strategy";
 import { evaluateRangeBreakout } from "../strategy/rangeBreakout.strategy";
+import { detectSwings } from "../structure/swingDetector";
+import { detectLiquiditySweep } from "../strategy/liquiditySweep.strategy";
 
 export function generateSignal(
   spot: number,
@@ -24,6 +26,17 @@ export function generateSignal(
   supportZones: number[],
   resistanceZones: number[]
 ) {
+
+  const swings = detectSwings(candles);
+
+  const sweepTrade = detectLiquiditySweep(candles, swings);
+
+  if (sweepTrade) {
+    return {
+      source: "LIQUIDITY_SWEEP",
+      ...sweepTrade,
+    };
+  }
 
   const breakoutTrade = evaluateRangeBreakout(
     spot,
@@ -36,6 +49,20 @@ export function generateSignal(
     return {
       source: "RANGE_BREAKOUT",
       ...breakoutTrade,
+    };
+  }
+  
+  const fibTrade = evaluateFibTrend(
+    spot,
+    rsi,
+    oiBias,
+    candles
+  );
+
+  if (fibTrade) {
+    return {
+      source: "FIB_TREND",
+      ...fibTrade,
     };
   }
 
@@ -52,20 +79,6 @@ export function generateSignal(
     return {
       source: "PULLBACK",
       ...pullbackTrade,
-    };
-  }
-  
-  const fibTrade = evaluateFibTrend(
-    spot,
-    rsi,
-    oiBias,
-    candles
-  );
-
-  if (fibTrade) {
-    return {
-      source: "FIB_TREND",
-      ...fibTrade,
     };
   }
 
